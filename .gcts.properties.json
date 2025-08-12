@@ -1,0 +1,14 @@
+{
+  "name": "zzui2test",
+  "version": "1.0.0",
+  "description": "ZZUI2TEST",
+  "repositoryLayout": {
+    "formatVersion": 6,
+    "format": "json",
+    "metaInformation": ".gctsmetadata/",
+    "tableContent": "true",
+    "readableSource": "false",
+    "keepClient": "false",
+    "fingerprintSeckey": "/BYOG/FPRINT_RT/86C4C7D7337B1FE09DE766859636AB5E_0"
+  }
+}
